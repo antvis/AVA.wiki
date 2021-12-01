@@ -43,9 +43,28 @@ Under the root of this repo, try:
 npm start
 ```
 
-and visit [localhost:8881](localhost:8881), you might interact with the demos.
+and visit http://localhost:8881/, you might interact with the demos.
 
 Also, try to add a demo after changing something or adding some features.
+
+## Site
+
+Site means the official website of AVA: https://ava.antv.vision/
+
+It is under `sites/ava-site/` and managed by lerna as well.
+
+To develop the site:
+
+```bash
+// root
+npm run setup:site
+npm run start:site
+
+// or, cd sites/ava-site
+npm start
+```
+
+Visit http://localhost:8880/ after the build is complete.
 
 ## Git
 
