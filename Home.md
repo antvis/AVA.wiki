@@ -2,5 +2,6 @@
 
 ## Resources
 
+- [Development](https://github.com/antvis/AVA/wiki/Development)
 - [API Reference](https://github.com/antvis/AVA/blob/master/API.md)
 - [Examples](https://github.com/antvis/AVA/blob/master/EXAMPLES.md)
